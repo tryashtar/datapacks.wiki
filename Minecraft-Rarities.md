@@ -22,6 +22,7 @@ I am still collecting information. If you know of any obscure versions that allo
 |Nitwit with Trades
 |Vindicator without Axe
 |Pigman without Sword
+|Killer Rabbit
 
 ### Blocks
 | Name | Introduced | Removed | Instructions |
