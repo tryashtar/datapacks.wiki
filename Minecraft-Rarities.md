@@ -10,7 +10,7 @@ I am still collecting information. If you know of any obscure versions that allo
 | Name | Introduced | Removed | Instructions |
 |-|-|-|-|
 |Un-enchanted Book|15w31a|15w42a|[MC-83897](https://bugs.mojang.com/browse/MC-83897)<br>All books from fishing or loot chests between these versions have no enchantments.
-|Stackable item without NBT:<li>Firework</li><li>Firework Star</li><li>Written Book</li><li>Tipped Arrow</li>|13w21b*|-|[MC-17431](https://bugs.mojang.com/browse/MC-17431)<br>Shift-click any of these items into an enchanting table.
+|Stackable item without NBT:<li>Firework</li><li>Firework Star</li><li>Written Book</li><li>Tipped Arrow</li>|13w21b*|-|[MC-17431](https://bugs.mojang.com/browse/MC-17431)<br>Shift-click any of these items in a stack of two or greater into an enchanting table.
 |Infinity + Mending Bow|15w42a|16w50a
 |Vanishing Normal Item|1.11-pre1*|1.11|[MC-110074](https://bugs.mojang.com/browse/MC-110074)<br>Apply the curse of vanishing to any item using a book and anvil.
 |Uncraftable Potion|16w38a*<br>17w47b*|16w39a<br>17w49a|[MC-107154](https://bugs.mojang.com/browse/MC-107154) / [MC-122536](https://bugs.mojang.com/browse/MC-122536)<br>Go fishing for junk until the water bottle is caught -- it will be the uncraftable potion instead.
