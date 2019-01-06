@@ -33,6 +33,7 @@ I am still collecting information. If you know of any obscure versions that allo
 |Adult Drowned Jockey
 |Dolphin Wearing Armor|18w15a*|18w21a|[MC-128493](https://bugs.mojang.com/browse/MC-128493)<br>Throw a piece of armor or shield at a dolphin.
 |Armor Stand with Shield|1.11.2*|18w32a|[MC-112533](https://bugs.mojang.com/browse/MC-112533)<br>Use a dispenser to dispense the shield onto an armor stand.
+|Dark Purple Shulker|18w10b|18w20a|[MC-126883](https://bugs.mojang.com/browse/MC-126883)<br>All pre-existing shulkers turn dark purple upon being loaded in these versions.
 
 ### Blocks
 | Name | Introduced | Removed | Instructions |
